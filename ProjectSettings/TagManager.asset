@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - ground
+  - platform
+  - Enemy
+  - enemies
+  - Boss
+  - Assistant
+  - checkPoint1
+  - lava
+  - lastCheckP
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - groundLayer
+  - Player
+  - enemies
+  - boss
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: New Layer 7
+    uniqueID: 536395643
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: WATER BOX
+    uniqueID: 2157017455
+    locked: 0
+  - name: background
+    uniqueID: 3029804207
+    locked: 0
+  - name: Foreground
+    uniqueID: 239149359
+    locked: 0
+  - name: ground rock
+    uniqueID: 2208355183
+    locked: 0
+  - name: grass
+    uniqueID: 3929460033
+    locked: 0
+  - name: Enemy
+    uniqueID: 2203092209
+    locked: 0
+  - name: PLAY
+    uniqueID: 2106541487
+    locked: 0
+  m_RenderingLayers:
+  - Default

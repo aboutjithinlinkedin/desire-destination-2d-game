@@ -1,38 +1,27 @@
 ﻿# DESIRE DESTINATION
 
-A 2D Unity game project by [Jithin S](https://www.linkedin.com/in/jithin-s-294b08401/). This repository shares the gameplay and supporting C# scripts from the project.
+A 2D game developed in Unity by [Jithin S](https://www.linkedin.com/in/jithin-s-294b08401/).
 
-## Systems represented
+## Project contents
 
-- Player movement, jumping and combat
-- Enemy behavior, boss encounters and health UI
-- Portals, scene transitions and checkpoints
-- Menu, story and audio controls
-- Prototype local SQLite save and account functionality
+- `Assets/` contains the Unity scenes, scripts, prefabs, art, audio, UI and their original metadata.
+- `Packages/` contains the Unity package manifest and lock file.
+- `ProjectSettings/` contains the editor and project configuration.
 
-## Project layout
+The main scenes are in `Assets/Scenes/`. Open the project with Unity 6000.0.47f1 using Unity Hub, allow package import to finish, then open `Assets/Scenes/MAIN MENU.unity`. The enabled build scenes are listed in `ProjectSettings/EditorBuildSettings.asset`.
 
-- `Assets/Scripts/` contains the source scripts.
-- `Packages/manifest.json` records the original Unity package dependencies.
-- `ProjectSettings/ProjectVersion.txt` records the Unity editor version (6000.0.47f1).
+## Gameplay systems
 
-## Using the source
+The C# scripts cover player movement and combat, enemies and bosses, health and shields, portals, scene transitions, story and menu controls, and local SQLite saves.
 
-Open a Unity 6 project and add the scripts and required packages. The original scenes, prefabs, art, audio and other assets are not included. Some scripts require scene references and components to be configured in the Unity Inspector. This source snapshot is not a complete, runnable game project.
+## Licensing and credits
 
-The original project uses Unity UI, TextMesh Pro, Cinemachine and Mono.Data.Sqlite. SQLite availability depends on the target platform. The scripts use legacy Input APIs as well as packages listed in the manifest. Configure the Unity input backend accordingly.
+The MIT license in `LICENSE` applies to the original game scripts. Third-party art, audio, fonts, plugins and other packages retain their respective licenses and credits. Review the notices and readme files included with each asset pack before reusing or redistributing those files. See `THIRD_PARTY_NOTICES.md`.
 
-## Security note
+## Security
 
-The prototype account system stores passwords as plain text in a local SQLite database. Do not use it for real accounts without replacing it with a secure authentication design.
+The prototype account system stores passwords in plain text in a local SQLite database. Replace it with a secure authentication design before using real accounts. Unity cloud project identifiers have been cleared from the shared project settings.
 
-## Assets and licensing
+## Local files
 
-The original project contains third-party art, audio, fonts and other assets. These are excluded from this repository. Obtain any required assets from their original publishers under the applicable licenses. Unity Asset Store assets generally cannot be redistributed as standalone source files.
-
-The MIT license applies to the original scripts shared here. Third-party packages and assets retain their respective licenses.
-
-## Contributions
-
-Issues and pull requests concerning the shared scripts are welcome.
-
+Unity recreates `Library/`, `Temp/`, logs and generated IDE files. These machine-specific files and old project backups are excluded. No standalone build is included.
