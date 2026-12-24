@@ -1,4 +1,4 @@
-﻿# DESIRE DESTINATION
+# DESIRE DESTINATION
 
 A 2D game developed in Unity by [Jithin S](https://www.linkedin.com/in/jithin-s-294b08401/).
 
@@ -25,3 +25,5 @@ The prototype account system stores passwords in plain text in a local SQLite da
 ## Local files
 
 Unity recreates `Library/`, `Temp/`, logs and generated IDE files. These machine-specific files and old project backups are excluded. No standalone build is included.
+
+Some assets were sourced from the Unity Asset Store as free assets. Their publishers retain their rights, and the applicable Unity Asset Store terms and individual licenses apply.
