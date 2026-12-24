@@ -31,7 +31,7 @@ public class SaveGameManager : MonoBehaviour
             }
         }
 
-        Debug.Log("Game saved for user: " + username);
+
     }
 
     // Load the game data for the user
@@ -59,7 +59,7 @@ public class SaveGameManager : MonoBehaviour
             }
         }
 
-        Debug.Log("No save data found for user: " + username);
+
         return (Vector2.zero, "TERRAIN 1", 0); // fallback default
     }
 

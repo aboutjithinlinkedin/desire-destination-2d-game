@@ -20,7 +20,7 @@ The MIT license in `LICENSE` applies to the original game scripts. Third-party a
 
 ## Security
 
-The prototype account system stores passwords in plain text in a local SQLite database. Replace it with a secure authentication design before using real accounts. Unity cloud project identifiers have been cleared from the shared project settings.
+Local accounts use salted PBKDF2-SHA256 password hashes. Existing plaintext accounts are upgraded after a successful login. Old database backups may still contain plaintext passwords. This local prototype has not been audited for production authentication. Unity cloud project identifiers have been cleared from the shared project settings.
 
 ## Local files
 
